@@ -18,7 +18,7 @@ RUN apk upgrade --no-cache \
     coreutils=9.11-r0 \
     curl=8.23.0-r0 \
     git=2.54.1-r0 \
-    openssl=3.5.9-r1 \
+    openssl=3.5.10-r0 \
     outils-sha256=0.14-r0 \
     perl-archive-zip=1.68-r3 \
     perl-utils=5.42.3-r0 \
