@@ -3,11 +3,11 @@
 Multi-platform Docker container with utilities to compute hashes (CRC32, MD5, SHA-1, SHA-256, SHA-512, Argon2...).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](hash/Dockerfile)
-[![Docker Build](https://github.com/leplusorg/docker-hash/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-hash/actions?query=workflow:"Docker")
+[![Docker Build](https://github.com/leplusorg/docker-hash/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-hash/actions?query=workflow:"Docker"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/hash)](https://hub.docker.com/r/leplusorg/hash)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/hash)](https://hub.docker.com/r/leplusorg/hash)
 [![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-hash?sort=semver)](https://hub.docker.com/r/leplusorg/hash)
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10075/badge)](https://bestpractices.coreinfrastructure.org/projects/10075)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/10075/badge)](https://www.bestpractices.dev/projects/10075)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-hash/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-hash)
 
 ## Example not using the filesystem
