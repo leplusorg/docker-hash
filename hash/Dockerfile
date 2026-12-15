@@ -24,7 +24,7 @@ RUN apk upgrade --no-cache \
     perl-utils=5.42.3-r0 \
     py3-pip=26.1.2-r1 \
     python3=3.14.11-r0 \
-    rhash=1.4.6-r0 \
+    rhash=1.4.6-r1 \
     xxhash=0.8.3-r1 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
