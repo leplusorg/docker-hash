@@ -13,18 +13,18 @@ SHELL ["/bin/ash", "-euo", "pipefail", "-c"]
 
 RUN apk upgrade --no-cache \
     && apk add --no-cache \
-    apache2-utils=2.4.71-r0 \
+    apache2-utils=2.4.72-r0 \
     argon2=20190702-r5 \
-    coreutils=9.11-r0 \
-    curl=8.23.0-r0 \
-    git=2.54.1-r0 \
+    coreutils=9.11-r3 \
+    curl=8.24.0-r0 \
+    git=2.56.1-r0 \
     openssl=3.5.10-r0 \
     outils-sha256=0.14-r0 \
     perl-archive-zip=1.68-r3 \
     perl-utils=5.44.0-r0 \
-    py3-pip=26.1.2-r1 \
+    py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
-    rhash=1.4.6-r0 \
+    rhash=1.4.6-r1 \
     xxhash=0.8.3-r1 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
