@@ -16,7 +16,7 @@ RUN apk upgrade --no-cache \
     apache2-utils=2.4.72-r0 \
     argon2=20190702-r5 \
     coreutils=9.11-r3 \
-    curl=8.23.0-r0 \
+    curl=8.24.0-r0 \
     git=2.56.1-r0 \
     openssl=3.5.10-r0 \
     outils-sha256=0.14-r0 \
