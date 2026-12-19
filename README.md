@@ -82,7 +82,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Compute checksums
-        uses: leplusorg/docker-hash@v3.25.0
+        uses: leplusorg/docker-hash@3fe9eb14ae5ccd7e11720e1a8f024f437a9f72e1 # v3.25.0
         with:
           args: sha256sum dist/* > SHA256SUMS
 ```
@@ -103,7 +103,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Compute checksums
-  uses: leplusorg/docker-hash@v3.25.0
+  uses: leplusorg/docker-hash@3fe9eb14ae5ccd7e11720e1a8f024f437a9f72e1 # v3.25.0
   with:
     network: default
     args: sha256sum dist/* > SHA256SUMS
@@ -131,10 +131,11 @@ The action runs the `leplusorg/hash` image matching the release you pin it to:
 reads the version from its own code (the base image version in
 [`hash/Dockerfile`](hash/Dockerfile), which is also what names each release),
 so pinning to the release's full commit SHA works the same way and is the
-safest option, since a SHA cannot be moved like a tag can:
+safest option, since a SHA cannot be moved like a tag can. That is the form the
+examples above use:
 
 ```yaml
-- uses: leplusorg/docker-hash@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-hash@3fe9eb14ae5ccd7e11720e1a8f024f437a9f72e1 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
