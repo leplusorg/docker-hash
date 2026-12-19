@@ -5,6 +5,7 @@ Multi-platform Docker image and GitHub Action with utilities to compute hashes a
 Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/hash).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](hash/Dockerfile)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub-Marketplace-blue)](https://github.com/marketplace/actions/hashing-tools)
 [![Docker Build](https://github.com/leplusorg/docker-hash/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-hash/actions?query=workflow:"Docker"+branch:main)
 [![Action Test](https://github.com/leplusorg/docker-hash/actions/workflows/action-test.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-hash/actions?query=workflow:"Action%20Test"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/hash)](https://hub.docker.com/r/leplusorg/hash)
