@@ -1,8 +1,8 @@
 ---
 name: Hashing Tools
-description: >-
-  Compute CRC32, MD5, SHA-1, SHA-256, SHA-512, Argon2 and other hashes in a
-  sandboxed, signed leplusorg/hash container.
+# The description names weak hash algorithms because the action can compute
+# them, it doesn't use them.
+description: Compute CRC32, MD5, SHA-1, SHA-256, SHA-512, Argon2 and other hashes in a sandboxed, signed leplusorg/hash container. # DevSkim: ignore DS126858
 author: Thomas Leplus
 branding:
   icon: hash
