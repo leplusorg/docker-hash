@@ -1,6 +1,8 @@
 # Hash
 
-Multi-platform Docker container with utilities to compute hashes (CRC32, MD5, SHA-1, SHA-256, SHA-512, Argon2...).
+Multi-platform Docker image and GitHub Action with utilities to compute hashes and checksums (CRC32, MD5, SHA-1, SHA-256, SHA-512, Argon2, xxHash...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/hash).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](hash/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-hash/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-hash/actions?query=workflow:"Docker"+branch:main)
